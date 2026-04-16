@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-background: #f8fafa;
+  --color-on-surface: #2d3435;
+  --color-on-surface-muted: #596061;
+  --color-primary: #006b64;
+  --color-on-primary: #e2fffa;
+  --color-primary-container: #7fe6db;
+  --color-surface-low: #f0f4f4;
+  --color-card: #ffffff;
+  --font-piclog-body: 'Be Vietnam Pro', 'Pretendard', ui-sans-serif, system-ui,
+    sans-serif;
+  --font-piclog-display: 'Plus Jakarta Sans', ui-sans-serif, system-ui,
+    sans-serif;
+  --shadow-editorial: 0 20px 40px -15px rgb(45 52 53 / 0.06);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    font-family: var(--font-piclog-body);
+    background-color: var(--color-background);
+    color: var(--color-on-surface);
+    -webkit-tap-highlight-color: rgb(0 107 100 / 0.12);
+  }
+}
